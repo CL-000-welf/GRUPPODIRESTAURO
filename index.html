@@ -303,70 +303,39 @@
             letter-spacing: 0.5px;
             margin-bottom: 1.5rem;
         }
-/*
-       .sectors-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
+.team-sectors-divider {
             width: 100%;
-            max-width: 220px;
+            border-top: 1px solid rgba(37, 96, 96, 0.18);
+            padding-top: 1rem;
             margin-top: auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        .sector-chip {
-            padding: 6px 4px;
-            border-radius: 6px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-align: center;
-            letter-spacing: 0.5px;
-            transition: all 0.2s ease;
-        }
-
-        .sector-chip.active {
-            background-color: rgba(37, 96, 96, 0.1);
-            color: var(--color-verde-ossido);
-            border: 1px solid rgba(37, 96, 96, 0.3);
-        }
-
-        .sector-chip.inactive {
-            background-color: rgba(0, 0, 0, 0.02);
-            color: rgba(119, 120, 115, 0.35);
-            border: 1px dashed rgba(0, 0, 0, 0.08);
-        }
-        */
-
-
-.sectors-list {
+            min-height: 92px;
             display: flex;
-            flex-wrap: wrap;
+            flex-direction: column;
             justify-content: center;
-            align-content: center;
-            gap: 8px;
-            width: 100%;
-            max-width: 230px;
-            margin-top: auto;
-            min-height: 68px; /* Mantiene tutte le card perfettamente allineate in altezza */
-            position: relative;
-            z-index: 1;
+            align-items: center;
         }
 
-        .sector-chip {
-            padding: 6px 14px;
-            border-radius: 50px; /* Forma a pillola più elegante per badge singoli */
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-align: center;
-            letter-spacing: 0.5px;
-            background-color: rgba(37, 96, 96, 0.1);
+        .sectors-wrapper {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            gap: 5px;
+        }
+
+        .sector-line {
+            font-size: 0.78rem;
+            line-height: 1.35;
+            color: var(--color-dark);
+            letter-spacing: 0.2px;
+        }
+
+        .sector-line strong {
             color: var(--color-verde-ossido);
-            border: 1px solid rgba(37, 96, 96, 0.3);
-            transition: all 0.2s ease;
+            font-weight: 600;
         }
 
-        /**/
+
 
         .sector-box {
             background-color: rgba(37, 96, 96, 0.04);
@@ -648,10 +617,12 @@
                         </div>
                         <h3 class="team-name">Marica Negri</h3>
                         <p class="team-role">Restauratrice Beni&nbsp;Culturali</p>
-                        <div class="sectors-list">
-                            <span class="sector-chip">Settore 1</span>
-                            <span class="sector-chip">Settore 2</span>
-                            <span class="sector-chip">Settore 4</span>
+                        <div class="team-sectors-divider">
+                            <div class="sectors-wrapper">
+                                <span class="sector-line"><strong>Settore 1</strong> · Materiali lapidei</span>
+                                <span class="sector-line"><strong>Settore 2</strong> · Superfici decorate</span>
+                                <span class="sector-line"><strong>Settore 4</strong> · Manufatti lignei</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -664,8 +635,10 @@
                         </div>
                         <h3 class="team-name">Isotta Lorenzini</h3>
                         <p class="team-role">Restauratrice Beni&nbsp;Culturali</p>
-                        <div class="sectors-list">
-                            <span class="sector-chip">Settore 2</span>
+                        <div class="team-sectors-divider">
+                            <div class="sectors-wrapper">
+                                <span class="sector-line"><strong>Settore 2</strong> · Superfici decorate<br>dell'architettura</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -678,10 +651,12 @@
                         </div>
                         <h3 class="team-name">Massimo Sidoli</h3>
                         <p class="team-role">Restauratore Beni&nbsp;Culturali</p>
-                        <div class="sectors-list">
-                            <span class="sector-chip">Settore 1</span>
-                            <span class="sector-chip">Settore 2</span>
-                            <span class="sector-chip">Settore 4</span>
+                        <div class="team-sectors-divider">
+                            <div class="sectors-wrapper">
+                                <span class="sector-line"><strong>Settore 1</strong> · Materiali lapidei</span>
+                                <span class="sector-line"><strong>Settore 2</strong> · Superfici decorate</span>
+                                <span class="sector-line"><strong>Settore 4</strong> · Manufatti lignei</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -694,15 +669,16 @@
                         </div>
                         <h3 class="team-name">Marco Sanguanini</h3>
                         <p class="team-role">Restauratore Beni&nbsp;Culturali</p>
-                        <div class="sectors-list">
-                            <span class="sector-chip">Settore 3</span>
-                            <span class="sector-chip">Settore 4</span>
+                        <div class="team-sectors-divider">
+                            <div class="sectors-wrapper">
+                                <span class="sector-line"><strong>Settore 3</strong> · Dipinti su tavola e tela</span>
+                                <span class="sector-line"><strong>Settore 4</strong> · Manufatti lignei</span>
+                            </div>
                         </div>
                     </div>
                 </div>
 
             </div>
-
             
           
         </div>
