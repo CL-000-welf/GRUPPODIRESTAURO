@@ -304,37 +304,31 @@
             margin-bottom: 1.5rem;
         }
 
-        .sectors-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
+        .sectors-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: center;
             gap: 8px;
             width: 100%;
-            max-width: 220px;
+            max-width: 230px;
             margin-top: auto;
+            min-height: 68px;
             position: relative;
             z-index: 1;
         }
 
         .sector-chip {
-            padding: 6px 4px;
-            border-radius: 6px;
+            padding: 6px 14px;
+            border-radius: 50px;
             font-size: 0.75rem;
             font-weight: 600;
             text-align: center;
             letter-spacing: 0.5px;
-            transition: all 0.2s ease;
-        }
-
-        .sector-chip.active {
             background-color: rgba(37, 96, 96, 0.1);
             color: var(--color-verde-ossido);
             border: 1px solid rgba(37, 96, 96, 0.3);
-        }
-
-        .sector-chip.inactive {
-            background-color: rgba(0, 0, 0, 0.02);
-            color: rgba(119, 120, 115, 0.35);
-            border: 1px dashed rgba(0, 0, 0, 0.08);
+            transition: all 0.2s ease;
         }
 
         .sector-box {
@@ -616,11 +610,10 @@
                         </div>
                         <h3 class="team-name">Marica Negri</h3>
                         <p class="team-role">Restauratrice Beni&nbsp;Culturali</p>
-                        <div class="sectors-grid">
-                            <span class="sector-chip active">Settore 1</span>
-                            <span class="sector-chip active">Settore 2</span>
-                            <span class="sector-chip inactive">Settore 3</span>
-                            <span class="sector-chip active">Settore 4</span>
+                        <div class="sectors-list">
+                            <span class="sector-chip">Settore 1</span>
+                            <span class="sector-chip">Settore 2</span>
+                            <span class="sector-chip">Settore 4</span>
                         </div>
                     </div>
                 </div>
@@ -633,11 +626,8 @@
                         </div>
                         <h3 class="team-name">Isotta Lorenzini</h3>
                         <p class="team-role">Restauratrice Beni&nbsp;Culturali</p>
-                        <div class="sectors-grid">
-                            <span class="sector-chip inactive">Settore 1</span>
-                            <span class="sector-chip active">Settore 2</span>
-                            <span class="sector-chip inactive">Settore 3</span>
-                            <span class="sector-chip inactive">Settore 4</span>
+                        <div class="sectors-list">
+                            <span class="sector-chip">Settore 2</span>
                         </div>
                     </div>
                 </div>
@@ -650,11 +640,10 @@
                         </div>
                         <h3 class="team-name">Massimo Sidoli</h3>
                         <p class="team-role">Restauratore Beni&nbsp;Culturali</p>
-                        <div class="sectors-grid">
-                            <span class="sector-chip active">Settore 1</span>
-                            <span class="sector-chip active">Settore 2</span>
-                            <span class="sector-chip inactive">Settore 3</span>
-                            <span class="sector-chip active">Settore 4</span>
+                        <div class="sectors-list">
+                            <span class="sector-chip">Settore 1</span>
+                            <span class="sector-chip">Settore 2</span>
+                            <span class="sector-chip">Settore 4</span>
                         </div>
                     </div>
                 </div>
@@ -667,11 +656,9 @@
                         </div>
                         <h3 class="team-name">Marco Sanguanini</h3>
                         <p class="team-role">Restauratore Beni&nbsp;Culturali</p>
-                        <div class="sectors-grid">
-                            <span class="sector-chip inactive">Settore 1</span>
-                            <span class="sector-chip inactive">Settore 2</span>
-                            <span class="sector-chip active">Settore 3</span>
-                            <span class="sector-chip active">Settore 4</span>
+                        <div class="sectors-list">
+                            <span class="sector-chip">Settore 3</span>
+                            <span class="sector-chip">Settore 4</span>
                         </div>
                     </div>
                 </div>
